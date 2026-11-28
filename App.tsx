@@ -5,7 +5,7 @@ export default function App() {
     <View style={styles.container}>
       <Text style={styles.title}>SIGMA Mantenimiento</Text>
       <Text>Entorno instalado correctamente</Text>
-      <Pressable style={styles.button} onPress={() => alert("¡Funciona!")}>
+      <Pressable style={styles.button} onPress={() => alert("Funciona!!!")}>
         <Text style={styles.buttonText}>Verificar</Text>
       </Pressable>
       <StatusBar style="auto" />
